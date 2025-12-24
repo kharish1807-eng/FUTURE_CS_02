@@ -1,0 +1,23 @@
+# SIEM Tool Overview (Simulated)
+## Selected SIEM Tool
+Splunk (Free Trial) / Elastic Stack (ELK)
+## Purpose of SIEM
+A SIEM tool is used by SOC teams to collect, analyze, and correlate
+security logs from multiple sources in real time.
+## Simulated Analysis
+In this task, simulated authentication and network logs were analyzed
+to identify suspicious activities such as brute-force login attempts
+and repeated access from unknown IP addresses.
+## Alert Identification
+- Multiple failed login attempts from same IP
+- Repeated authentication attempts in short time
+- Targeting of admin account
+## Alert Severity
+- Brute-force attack: Medium severity
+- Potential unauthorized access: High severity
+## SOC Analyst Action
+- Monitor alerts via dashboard
+- Escalate incident
+- Initiate response and remediation
+
+

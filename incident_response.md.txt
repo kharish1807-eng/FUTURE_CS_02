@@ -1,0 +1,19 @@
+# Incident Response Report
+## Incident Overview
+A brute-force login attack was detected based on multiple failed login
+attempts from the same IP addresses.
+## Containment Actions
+- Identified and blocked malicious IP addresses
+- Temporarily restricted affected user accounts
+## Eradication Steps
+- Reset compromised account passwords
+- Removed unauthorized access attempts
+## Recovery
+- Restored normal login functionality
+- Continued monitoring of system logs
+## Preventive Measures
+- Implement account lockout policies
+- Enable multi-factor authentication (MFA)
+- Monitor logs continuously
+
+

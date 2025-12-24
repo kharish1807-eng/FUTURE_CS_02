@@ -1,0 +1,16 @@
+# Incident Analysis Report
+## Observed Activity
+Multiple failed login attempts were detected from the same IP address
+within a short time interval.
+## Suspicious Indicators
+- Repeated failed login attempts
+- Same IP address used multiple times
+- Admin account targeted
+## Indicators of Compromise (IoCs)
+- IP Address: 192.168.1.45
+- IP Address: 203.0.113.10
+## Incident Classification
+- Attack Type: Brute Force Attack
+- Severity: Medium
+
+
